@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Mi proyecto</title>
+    <script src='main.js'></script>
+</head>
+
+<body>
+
+    <wc-router>
+        <h1>Componente navegación</h1>
+        <wc-navbar></wc-navbar>
+
+        <wc-viewport>
+            <wc-route path="/default">
+                <wc-home></wc-home>
+            </wc-route>
+
+            <wc-route path="/pagina_2">
+                <h2>Hola desde la wc-pagina2</h2>
+                <wc-pagina2></wc-pagina2>
+            </wc-route>
+                        
+            <wc-route path="/pagina_3">
+                <wc-pagina3></wc-pagina3>
+                <button>Boton</button>
+            </wc-route>
+        </wc-viewport>
+    </wc-router>
+</body>
+
+</html>
